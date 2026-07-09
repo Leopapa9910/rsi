@@ -2,7 +2,7 @@
   "name": "Frostline",
   "short_name": "Frostline",
   "description": "RSI가 임계선 아래로 내려간 종목을 지켜봅니다.",
-  "start_url": "./index.html",
+  "start_url": "/rsi/",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
